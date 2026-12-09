@@ -15,6 +15,6 @@ around it.
 
 - [Website and documentation](https://syncshell.io)
 - [Syncshell Web](https://github.com/syncshell/syncshell-webui)
-- [Omarchy plugin](https://github.com/omarchy-QOL/syncshell)
+- [Omarchy plugin](https://github.com/syncshell/syncshell)
 
 
