@@ -5,16 +5,11 @@
 
 # Syncshell
 
-One Syncthing, every interface.
-
 Syncshell provides interfaces for controlling Syncthing from your
-desktop shell, browser, terminal, or desktop application.
+desktop shell plugins, browsers, terminals, or as a desktop application.
 
-Syncthing remains the synchronization engine. Syncshell supplies the form factors 
-around it.
+Syncshell currently supplies the following form factors around Syncthing:
 
 - [Website and documentation](https://syncshell.io)
 - [Syncshell Web](https://github.com/syncshell/syncshell-webui)
 - [Omarchy plugin](https://github.com/syncshell/syncshell)
-
-
