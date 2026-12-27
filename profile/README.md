@@ -13,3 +13,5 @@ Syncshell currently supplies the following form factors around Syncthing:
 - [Website and documentation](https://syncshell.io)
 - [Syncshell Web](https://github.com/syncshell/syncshell-webui)
 - [Omarchy plugin](https://github.com/syncshell/syncshell)
+- [Syncshell TUI](https://github.com/syncshell/syncshell-tui)
+- [Syncshell Desktop](https://github.com/syncshell/syncshell-gui)
