@@ -1,6 +1,6 @@
 <p align="center">
   <img src="assets/syncshell-banner.png"
-    alt="Syncshell. Best in class open source interfaces to Syncthing." width="1280">
+    alt="Syncshell. Best in class open source interfaces to Syncthing" width="1280">
 </p>
 
 # Syncshell
